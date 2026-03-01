@@ -1,0 +1,7 @@
+{
+  "name": "G2 Doom",
+  "description": "Classic Doom running on Even Realities G2 smart glasses",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "permissions": ["display", "input"]
+}
